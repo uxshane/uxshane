@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Min Kyu Kim (uxshane)
 
-<!--
-**uxshane/uxshane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Statistics + CS @ UIUC '22 · ML engineer building data-driven systems
 
-Here are some ideas to get you started:
+## 🛠️ Currently Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **asset-risk-analyzer**: Personal asset risk analysis ML platform (real estate forecasting, vacancy risk, portfolio analytics)
+- Targeting: Data Science / ML Engineering roles at Korean tech & healthcare IT companies
+
+## 📊 Coding Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=uxshane&show_icons=true&theme=tokyonight&count_private=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=uxshane&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=uxshane&layout=compact&theme=tokyonight&hide=html,css)
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=uxshane&theme=tokyonight&row=1&column=6)
