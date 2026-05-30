@@ -1,13 +1,4 @@
-# 👋 Hi, I'm Min Kyu Kim (uxshane)
-
-Statistics + CS @ UIUC '22 · ML engineer building data-driven systems
-
-## 🛠️ Currently Working On
-
-- **asset-risk-analyzer**: Personal asset risk analysis ML platform (real estate forecasting, vacancy risk, portfolio analytics)
-- Targeting: Data Science / ML Engineering roles at Korean tech & healthcare IT companies
-
-## 📊 Coding Stats
+## 📊 Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=uxshane&show_icons=true&theme=tokyonight&count_private=true)
 
